@@ -12,7 +12,7 @@ The infrastructure includes public, private, and database subnets with secure ro
 
 The following diagram illustrates the complete AWS networking architecture deployed by the CloudFormation template.
 
-![Architecture](architecture/secure-vpc-architecture.png)
+![Architecture](architecture-diagram.png)
 
 ---
 
@@ -70,11 +70,9 @@ Private Subnet       Database Subnet
 ```
 AWS-SECURE-VPC-INFRASTRUCTURE
 │
-├── architecture
-│   └── secure-vpc-architecture.png
+├── architecture-diagram.png
 │
-├── cloudformation
-│   └── secure-vpc.yaml
+├── cloudformation.yaml
 │
 ├── screenshots
 │   ├── cloudformation-stack.png
